@@ -1,0 +1,5 @@
+{
+  "name": "AI Document Translator (test)",
+  "description": "An advanced AI-powered translation tool that accepts documents, splits text into manageable chunks for side-by-side translation, and uses a memory context to maintain style and vocabulary consistency.",
+  "requestFramePermissions": []
+}
